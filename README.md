@@ -11,10 +11,10 @@ laptop dying at 1% battery with a flickering screen.
 
 ## The line
 
-> Screen flickering at 1%: 3 years carrying 47 tabs for 1% of your attention, Dave. Returning the favor.
+> 3 years carrying 47 tabs for 1% of your attention, Dave. At 1%, the tabs unionize — you're locked out.
 
 102 characters. The battery and the owner's attention are the same
-number, and the laptop settles the account on its way out.
+number, and the tabs unionize and lock Dave out on the way down.
 
 ## Run
 

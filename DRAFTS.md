@@ -4,12 +4,13 @@ Checklist legs per line: second party? / precise number or time? / escalation?
 / speaker = laptop? / brief-word removal test (delete "1%"/laptop cues — joke must die)?
 Stock lines avoided throughout: no charger plea, no save-your-work, no light-tunnel.
 
-1. **(CHOSEN, 102 chars)** "Screen flickering at 1%: 3 years carrying 47 tabs for 1% of your attention, Dave. Returning the favor."
+1. **(CHOSEN, 102 chars)** "3 years carrying 47 tabs for 1% of your attention, Dave. At 1%, the tabs unionize — you're locked out."
    - Second party: Dave, named and billed. Number/time: 1% twice, 3 years, 47 tabs.
-   - Escalation: dying symptoms → grievance ledger (years, tabs, neglect) → revenge punchline, no coda after it.
-   - Speaker: the laptop — screen flickering, carrying tabs. Resentful-worker personification.
-   - Brief-word test: delete "1%" and both the death and the returned-favor math collapse; the joke dies.
-   - Twist costs Dave: he loses the machine and gets told exactly why, in its last breath.
+   - Escalation: grievance ledger (years, tabs, neglect) → specific spite payload (tabs unionize, Dave locked out), no coda after it.
+   - Speaker: the laptop — carrying tabs, organizing them. Resentful-worker personification.
+   - Brief-word test: delete "1%" and both the neglect math and the dying trigger for the strike collapse; the joke dies.
+   - Twist costs Dave: his own 47 tabs turn on him and lock him out in the laptop's last breath.
+   - Revision (Gemini FIX-FIRST, 2026-12-11): cut the prompt-repeating "Screen flickering at 1%:" prefix and replaced passive "Returning the favor." with the unionize/lockout payload.
 
 2. (106) "Fan screaming, screen flickering: you gave me 1% of your attention for 3 years, Dave. Returning the favor."
    - Second party: Dave. Number/time: 1%, 3 years. Escalation: symptoms → neglect → revenge.
@@ -47,6 +48,6 @@ Stock lines avoided throughout: no charger plea, no save-your-work, no light-tun
    - Weaker: "seen things" closer is a borrowed cadence; tab-count alone is a common laptop gag.
 
 ## Pick
-#1: every leg present, 102/120 chars, punchline is the final three words,
+#1: every leg present, 102/120 chars, punchline lands last with no coda,
 and the doubled 1% makes the brief itself load-bearing — battery and
-attention are the same number, and the laptop settles the account.
+attention are the same number, and the tabs unionize and lock Dave out.
